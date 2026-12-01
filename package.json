@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "start": "node -e \"import('vite').then(({ preview }) => preview({ preview: { host: '0.0.0.0', port: Number(process.env.PORT) || 4173 } }))\"",
     "lint": "eslint .",
     "preview": "vite preview"
   },

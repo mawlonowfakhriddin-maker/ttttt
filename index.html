@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bektoshev Ikrom | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Onest:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #000;
+            --text: #fff;
+            --muted: #b4b8c2;
+            --line: #2a2d35;
+            --panel: #101218;
+            --accent: #7cb7ff;
+        }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: var(--bg);
+            color: var(--text);
+            font-family: "Onest", system-ui, sans-serif;
+            font-size: 1.05rem;
+            line-height: 1.65;
+        }
+        h1, h2, h3 {
+            font-family: "Bricolage Grotesque", "Onest", sans-serif;
+            line-height: 1.1;
+            margin: 0;
+        }
+        a { color: var(--accent); }
+        a:focus-visible, .btn:focus-visible {
+            outline: 3px solid var(--accent);
+            outline-offset: 3px;
+        }
+        .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+        nav { border-bottom: 1px solid var(--line); }
+        nav .wrap {
+            display: flex; gap: 24px; flex-wrap: wrap;
+            padding-top: 16px; padding-bottom: 16px;
+        }
+        nav a { color: var(--muted); text-decoration: none; font-size: .95rem; }
+        nav a:hover { color: var(--text); }
+
+        .hero { padding: 72px 0 56px; }
+        .hero .wrap {
+            display: grid; grid-template-columns: 1.2fr 1fr;
+            gap: 48px; align-items: center;
+        }
+        .hero h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 700; }
+        .hero p { color: var(--muted); max-width: 46ch; margin: 20px 0 28px; }
+        .btn {
+            display: inline-block; padding: 12px 22px; border-radius: 999px;
+            background: var(--text); color: #000; text-decoration: none; font-weight: 500;
+        }
+        .btn:hover { background: var(--accent); }
+        .hero img {
+            width: 100%; height: auto; border-radius: 24px; display: block;
+            background: var(--panel); border: 1px solid var(--line);
+        }
+
+        section { padding: 56px 0; border-top: 1px solid var(--line); }
+        section h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); margin-bottom: 24px; }
+        section p { max-width: 62ch; margin: 0 0 14px; }
+        .muted { color: var(--muted); }
+
+        .grid {
+            display: grid; gap: 16px;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        }
+        .card {
+            background: var(--panel); border: 1px solid var(--line);
+            border-radius: 16px; padding: 24px;
+        }
+        .card h3 { font-size: 1.25rem; margin-bottom: 10px; }
+        .card p { margin: 0; color: var(--muted); }
+        .card.unknown { border-style: dashed; }
+
+        .achievements { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+        .achievements li {
+            padding: 18px 22px; border-left: 4px solid var(--accent);
+            background: var(--panel); border-radius: 0 12px 12px 0;
+        }
+        .achievements li.soft { border-left-color: var(--line); }
+        .achievements strong { display: block; font-size: 1.1rem; margin-bottom: 2px; }
+
+        .pc { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+        .pc img { width: 100%; height: auto; border-radius: 20px; border: 1px solid var(--line); }
+
+        .follow { text-align: center; }
+        .follow p { margin-left: auto; margin-right: auto; }
+
+        footer {
+            border-top: 1px solid var(--line); padding: 28px 0;
+            text-align: center; color: var(--muted); font-size: .9rem;
+        }
+@media (max-width: 760px) {
+            .hero .wrap, .pc { grid-template-columns: 1fr; }
+            .hero { padding-top: 40px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="wrap">
+            <a href="#haqimda">Men haqimda</a>
+            <a href="#yonalishlar">Yoʻnalishlarim</a>
+            <a href="#yutuqlar">Yutuqlarim</a>
+            <a href="#kompyuter">Kompyuterim</a>
+            <a href="#ustozlar">Ustozlarim</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div>
+                <h1>Salom hammaga! Bu Bektoshev Ikromning portfoliosi</h1>
+                <p>Men frontend dasturlash, ingliz tili va matematika bilan shugʻullanaman. Bu yerda oʻzim, yutuqlarim va ustozlarim haqida bilib olasiz.</p>
+                <a class="btn" href="#ustozlar">Ustozlarimni koʻrish</a>
+            </div>
+            <img src="https://i.pinimg.com/originals/c3/fe/8a/c3fe8a0d6bcbcdeeb4d310e4f5e598e4.jpg"
+                 onerror="this.onerror=null;this.src='vostro3910.jpg';"
+                 alt="Dell Vostro 3910 kompyuteri">
+        </div>
+    </header>
+
+    <main>
+        <section id="haqimda">
+            <div class="wrap">
+                <h2>Men haqimda</h2>
+                <p>Men 2015-yilda Toshkent shahrida dunyoga kelganman.</p>
+                <p>Hozirda IT sohasidan frontend dasturlash yoʻnalishida oʻqiyman, shuningdek ingliz tilidan xalqaro sertifikat olish ustida ishlayman.</p>
+                <p class="muted">Vazifalarim va IT proyektlarimni oʻz kompyuterimda bajaraman.</p>
+            </div>
+        </section>
+
+        <section id="yonalishlar">
+            <div class="wrap">
+                <h2>Nimalarni oʻrganaman</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Frontend dasturlash</h3>
+                        <p>Veb-sahifalar yaratishni oʻrganyapman: HTML va CSS bilan sahifa tuzaman, dizayn beraman.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Ingliz tili</h3>
+                        <p>Til bilimimni oshiryapman va xalqaro sertifikatlar olish yoʻnalishida oʻqiyman.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Matematika</h3>
+                        <p>Matematika qoʻshimcha darslariga qatnayman va bilimimni mustahkamlayapman.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="yutuqlar">
+            <div class="wrap">
+                <h2>Yutuqlarim</h2>
+                <ul class="achievements">
+                    <li>
+                        <strong>2 ta B2 sertifikat</strong>
+                        Ingliz tilidan ikkita B2 darajadagi sertifikat qoʻlga kiritganman.
+                    </li>
+                    <li class="soft">
+                        <strong>Matematika</strong>
+                        Hozircha katta yutugʻim yoʻq, lekin nasib qilsa, bu ham boʻladi!
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="kompyuter">
+            <div class="wrap pc">
+                <div>
+                    <h2>Kompyuterim</h2>
+                    <p>Dell Vostro 3910. Vazifalarim va IT proyektlarimni shu kompyuterda qilaman.</p>
+                    <p class="muted">Har bir yangi sahifa va proyekt shu yerda tugʻiladi.</p>
+                </div>
+                <img src="https://www.bizdehesapli.com/urun/500N/N7519VDT3910EME1-W_3.png"
+                     onerror="this.onerror=null;this.src='vostro3910.jpg';"
+                     alt="Dell Vostro 3910 kompyuteri">
+            </div>
+        </section>
+<section id="ustozlar">
+            <div class="wrap">
+                <h2>Ustozlarim</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Instagram</h3>
+                        <p>Ustozim:<br><a href="https://www.instagram.com/mohkh_m/" target="_blank" rel="noopener">@mohkh_m</a></p>
+                    </div>
+                    <div class="card">
+                        <h3>Fahriddin Mavlonov</h3>
+                        <p>Dasturchi, ustozim.<br><a href="https://www.linkedin.com/search/results/people/?keywords=Fahriddin%20Mavlonov" target="_blank" rel="noopener">LinkedIn sahifasi</a></p>
+                    </div>
+                    <div class="card unknown">
+                        <h3>Matematika ustozim</h3>
+                        <p>Ijtimoiy tarmoqlardagi sahifalari nomaʼlum.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="follow">
+            <div class="wrap">
+                <h2>Ustozlarimga follow boʻling!</h2>
+                <p class="muted">Ular juda yaxshi ustozlar. Instagram va LinkedIn sahifalarini kuzatib boring.</p>
+                <a class="btn" href="https://www.instagram.com/mohkh_m/" target="_blank" rel="noopener">Instagramda follow qilish</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">© 2026 Bektoshev Ikrom</div>
+    </footer>
+</body>
+</html>
